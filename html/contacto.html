@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Cultural CECAR - Contacto</title>
+    <link rel="stylesheet" href="../estilos/estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Festival Cultural CECAR 2026</h1>
+        <p>Ponte en contacto con el equipo organizador</p>
+
+        <nav class="menu-principal" aria-label="Menú principal">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="programacion.html">Programación</a></li>
+                <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Información de Contacto</h2>
+            <p>Si tienes dudas, sugerencias o deseas participar en las próximas ediciones, escríbenos:</p>
+            
+            <p><strong>Ubicación:</strong> Campus CECAR, Carretera Troncal del Caribe, Sincelejo - Sucre.</p>
+            <p><strong>Correo electrónico:</strong> bienestar@cecar.edu.co</p>
+            <p><strong>Teléfono:</strong> (605) 279 8900 Ext. 123</p>
+
+            <img src="../recursos/foto.jpg" 
+                 alt="Mesa de información y contacto" 
+                 class="img-resaltada">
+        </section>
+
+        <section>
+            <h2>Envíanos un Mensaje</h2>
+            <form action="#" method="post" class="formulario-contacto">
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@cecar.edu.co" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-principal">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+
+</body>
+</html>
